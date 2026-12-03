@@ -998,3 +998,73 @@ section {
     padding-bottom: 60px;
   }
 }
+
+@media (max-width: 768px) {
+  /* 1. Герой: отступ сверху, чтобы h1 не налазил под шапку и меню */
+  .hero {
+    padding-top: 150px;
+  }
+
+  /* 2. Компактная шапка на мобилке */
+  .header__address,
+  .header__schedule {
+    display: none;
+  }
+
+  .header__top {
+    padding: 10px 0;
+  }
+
+  .header__top-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    order: 1;
+    flex: 0 0 auto;
+  }
+
+  .btn--header {
+    order: 2;
+    flex: 0 0 auto;
+  }
+
+  .header__right {
+    order: 3;
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .header__tel {
+    text-align: center;
+    width: 100%;
+    display: block;
+  }
+
+  /* 3. Меню: горизонтальная прокрутка, без переноса слов */
+  .header__menu-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 10px 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .header__menu-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .menu__link {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
