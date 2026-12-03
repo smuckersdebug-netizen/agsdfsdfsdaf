@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.textContent = originalText;
         btn.disabled = false;
 
-        message.textContent = `Заявка принята, ${data.name || 'клиент'}! Мы свяжемся с вами в ближайшее время, чтобы подтвердить запись.`;
+        message.textContent = 'Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.';
         message.classList.add('form-message--show');
 
         form.reset();
@@ -75,6 +75,145 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 6000);
       }, 1200);
     });
+  }
+
+  // === Калькулятор стоимости ===
+
+  const calcModal = document.getElementById('modal-calc');
+  const calcOpenBtn = document.getElementById('open-calc');
+
+  if (calcModal && calcOpenBtn) {
+    const BASE_PRICE = 15000;
+    const calcTabs = calcModal.querySelectorAll('.calc-tab');
+    const calcLevels = calcModal.querySelectorAll('.calc-level');
+    const calcOptionInputs = calcModal.querySelectorAll('.calc-option input[type="checkbox"]');
+    const calcTotalEl = document.getElementById('calcTotal');
+    const calcSubmitBtn = document.getElementById('calcSubmit');
+
+    let carCoef = 1;
+    let levelCoef = 1;
+
+    function formatPrice(value) {
+      return new Intl.NumberFormat('ru-RU').format(value);
+    }
+
+    function getTotal() {
+      let total = BASE_PRICE * carCoef * levelCoef;
+      calcOptionInputs.forEach((input) => {
+        if (input.checked) total += Number(input.dataset.price) || 0;
+      });
+      return Math.round(total / 50) * 50;
+    }
+
+    function updateTotal() {
+      if (calcTotalEl) {
+        calcTotalEl.textContent = 'от ' + formatPrice(getTotal()) + ' ₽';
+      }
+    }
+
+    function updatePressed(nodes) {
+      nodes.forEach((node) => {
+        node.setAttribute('aria-pressed', node.classList.contains('is-active') ? 'true' : 'false');
+      });
+    }
+
+    calcTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        calcTabs.forEach((item) => item.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        carCoef = Number(tab.dataset.class) || 1;
+        updatePressed(calcTabs);
+        updateTotal();
+      });
+    });
+
+    calcLevels.forEach((level) => {
+      level.addEventListener('click', () => {
+        calcLevels.forEach((item) => item.classList.remove('is-active'));
+        level.classList.add('is-active');
+        levelCoef = Number(level.dataset.level) || 1;
+        updatePressed(calcLevels);
+        updateTotal();
+      });
+    });
+
+    calcOptionInputs.forEach((input) => {
+      input.addEventListener('change', updateTotal);
+    });
+
+    function openCalcModal() {
+      calcModal.classList.add('open');
+      calcModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+      document.body.style.overflow = 'hidden';
+      document.documentElement.style.overflow = 'hidden';
+    }
+
+    function closeCalcModal() {
+      calcModal.classList.remove('open');
+      calcModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
+    }
+
+    calcOpenBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCalcModal();
+    });
+
+    calcModal.querySelector('.modal__backdrop').addEventListener('click', closeCalcModal);
+    calcModal.querySelector('.modal__close').addEventListener('click', closeCalcModal);
+
+    if (calcSubmitBtn) {
+      calcSubmitBtn.addEventListener('click', () => {
+        const activeTab = calcModal.querySelector('.calc-tab.is-active');
+        const activeLevel = calcModal.querySelector('.calc-level.is-active .calc-level__title');
+        const carLabel = activeTab ? activeTab.textContent.trim() : '';
+        const levelLabel = activeLevel ? activeLevel.textContent.trim() : '';
+        const selectedOptions = [];
+
+        calcOptionInputs.forEach((input) => {
+          if (input.checked) selectedOptions.push(input.dataset.option);
+        });
+
+        const summaryParts = [carLabel, levelLabel].concat(selectedOptions);
+        const summary = summaryParts.join(' · ') + ' – от ' + formatPrice(getTotal()) + ' ₽';
+
+        if (form) {
+          const select = form.querySelector('select[name="service"]');
+          if (select) {
+            let calcOption = select.querySelector('option[data-calc-option]');
+            if (!calcOption) {
+              calcOption = document.createElement('option');
+              calcOption.dataset.calcOption = 'true';
+              select.appendChild(calcOption);
+            }
+            calcOption.value = 'calculation';
+            calcOption.textContent = 'Расчёт: ' + summary;
+            select.value = 'calculation';
+          }
+        }
+
+        closeCalcModal();
+
+        const bookingSection = document.getElementById('booking');
+        if (bookingSection) {
+          window.setTimeout(() => {
+            const offset = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height'), 10) || 64;
+            window.scrollTo({ top: bookingSection.offsetTop - offset - 12, behavior: 'smooth' });
+          }, 80);
+        }
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && calcModal.classList.contains('open')) {
+        closeCalcModal();
+      }
+    });
+
+    updateTotal();
   }
 
   // === Модальные окна услуг ===
@@ -210,6 +349,112 @@ document.addEventListener('DOMContentLoaded', () => {
           if (sk) closeModal(sk);
         }, 3500);
       });
+    }
+  });
+
+  // === Модальное окно «Контакты и прямая связь с мастерами» ===
+  const contactsModal = document.getElementById('modal-contacts');
+  const contactsToast = document.getElementById('contacts-toast');
+  let contactsToastTimer = null;
+
+  function openContactsModal() {
+    if (!contactsModal) return;
+    contactsModal.classList.add('open');
+    contactsModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+  }
+
+  function closeContactsModal() {
+    if (!contactsModal) return;
+    contactsModal.classList.remove('open');
+    contactsModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    document.body.style.overflow = '';
+    document.documentElement.style.overflow = '';
+  }
+
+  function copyToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise((resolve, reject) => {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', true);
+      textarea.style.position = 'absolute';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      try {
+        document.execCommand('copy');
+        resolve();
+      } catch (err) {
+        reject(err);
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    });
+  }
+
+  function escapeHtml(text) {
+    const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
+    return String(text).replace(/[&<>"']/g, (ch) => map[ch] || ch);
+  }
+
+  function showContactsToast(value) {
+    if (contactsToastTimer) {
+      clearTimeout(contactsToastTimer);
+      contactsToastTimer = null;
+    }
+    if (!contactsToast) return;
+    contactsToast.innerHTML = 'Скопировано в буфер обмена: <span class="contacts-toast__value">' + escapeHtml(value) + '</span>';
+    contactsToast.classList.add('contacts-toast--show');
+    contactsToastTimer = setTimeout(() => {
+      contactsToast.classList.remove('contacts-toast--show');
+      contactsToastTimer = null;
+    }, 2500);
+  }
+
+  const openContactsBtn = document.getElementById('open-contacts');
+  const openContactsFooterBtn = document.getElementById('open-contacts-footer');
+  if (openContactsBtn) {
+    openContactsBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openContactsModal();
+    });
+  }
+  if (openContactsFooterBtn) {
+    openContactsFooterBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openContactsModal();
+    });
+  }
+
+  if (contactsModal) {
+    contactsModal.querySelector('.contacts-modal__close').addEventListener('click', closeContactsModal);
+
+    contactsModal.querySelector('.contacts-modal__backdrop').addEventListener('click', (e) => {
+      if (e.target === e.currentTarget) {
+        closeContactsModal();
+      }
+    });
+
+    contactsModal.querySelectorAll('.contacts-card__btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const text = btn.getAttribute('data-copy');
+        if (!text) return;
+        copyToClipboard(text).then(() => {
+          showContactsToast(text);
+        });
+      });
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && contactsModal && contactsModal.classList.contains('open')) {
+      closeContactsModal();
     }
   });
 });

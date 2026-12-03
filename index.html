@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZERVOLTIX DETAILING — детейлинг-студия в Москве</title>
-  <link rel="stylesheet" href="style.css">
+  <title>ZERVOLTIX DETAILING – детейлинг-студия в Москве</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-03-7">
 </head>
 <body>
   <header class="header" id="header">
@@ -16,8 +16,8 @@
           <div class="header__schedule">Ежедневно с 09:00 до 21:00, без выходных</div>
         </div>
         <div class="header__right">
-          <a class="header__tel" href="tel:+74950000000">+7 (495) 000-00-00</a>
-          <a class="btn btn--header" href="#booking">Записаться</a>
+          <a class="header__tel" href="tel:+70000000000">+7 (000) 000-00-00</a>
+          <a class="btn btn--header" href="#" id="open-calc">Рассчитать стоимость</a>
         </div>
       </div>
     </div>
@@ -26,18 +26,19 @@
         <a href="#" class="menu__link">Главная</a>
         <a href="#services" class="menu__link">Услуги и цены</a>
         <a href="#about" class="menu__link">О нас</a>
-        <a href="#" class="menu__link">О компании</a>
-        <a href="#" class="menu__link">Контакты</a>
-        <a href="#" class="menu__link">Гарантия</a>
+        <a href="#" class="menu__link" id="open-contacts">Контакты</a>
       </div>
     </nav>
   </header>
 
   <section class="hero" id="hero">
-    <div class="container hero__content">
-      <h1 class="hero__title">Детейлинг-центр полного цикла в Москве</h1>
-      <p class="hero__subtitle">ZERVOLTIX Detailing — студия бережного ухода и защиты кузова. Работаем в охраняемом боксе с фотоотчётом каждого этапа.</p>
-      <a class="btn btn--primary btn--large" href="#booking">Записаться со скидкой</a>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">ДЕТЕЙЛИНГ-СТУДИЯ В МОСКВЕ</div>
+        <h1 class="hero__title">Детейлинг-центр, где главный приоритет качество и радость клиента.</h1>
+        <p class="hero__subtitle">Замерим толщину лака и составим прозрачную смету за 15 минут. Фиксируем итоговую сумму и день выдачи автомобиля до передачи ключей.</p>
+        <a class="btn btn--primary btn--large" href="#booking">Записаться со скидкой</a>
+      </div>
     </div>
   </section>
   <section class="services" id="services">
@@ -49,7 +50,7 @@
       <div class="service-card__image" style="background-image: url('polirovka.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Полировка кузова</h3>
-        <p class="service-card__desc">Восстановление блеска и глубины цвета кузова. Удаление микроцарапин и потертостей для идеального вида.</p>
+        <p class="service-card__desc">Убираем паутинку и мелкие царапины, возвращаем глубину цвета. Работаем машинками Rupes с контролем толщины лака.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 12 000 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="polirovka">Подробнее</a>
@@ -60,7 +61,7 @@
       <div class="service-card__image" style="background-image: url('voda.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Керамическое покрытие 9H</h3>
-        <p class="service-card__desc">Долговечная защита кузова керамическим составом 9H с блеском до 2 лет.</p>
+        <p class="service-card__desc">Керамика 9H держится до 2 лет: гидрофобный слой, защита от химии и УФ, глубокий блеск.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 18 000 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="keramika">Подробнее</a>
@@ -71,7 +72,7 @@
       <div class="service-card__image" style="background-image: url('salon.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Химчистка салона автомобиля</h3>
-        <p class="service-card__desc">Чистка сидений, ковриков, потолка и багажника от пыли, пятен и запахов профессиональной химией.</p>
+        <p class="service-card__desc">Деликатная химчистка паром и составами Koch Chemie: сиденья, коврики, потолок, багажник. Без пятен и запаха.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 9 500 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="himchistka">Подробнее</a>
@@ -82,7 +83,7 @@
       <div class="service-card__image" style="background-image: url('xim.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Оклейка антигравийной плёнкой</h3>
-        <p class="service-card__desc">Защита капота, бампера, фар и зеркал от царапин, сколов и дорожного мусора прозрачной полиуретановой плёнкой.</p>
+        <p class="service-card__desc">Оклеиваем зоны риска полиуретаном SunTek или Llumar: капот, бампер, фары, зеркала. Плёнка 190–210 мкм, без сколов и царапин.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 25 000 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="plyonka">Подробнее</a>
@@ -93,7 +94,7 @@
       <div class="service-card__image" style="background-image: url('fara.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Полировка фар</h3>
-        <p class="service-card__desc">Восстановление прозрачности и яркости фар, удаление помутнений и царапин для безопасного вождения.</p>
+        <p class="service-card__desc">Шлифуем и полируем фары, снимаем помутнение и окисленный лак. Свет ярче, результат закрепляем защитным покрытием.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 3 500 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="phare">Подробнее</a>
@@ -104,7 +105,7 @@
       <div class="service-card__image" style="background-image: url('nano.webp')"></div>
       <div class="service-card__overlay">
         <h3 class="service-card__title">Нанокерамика кузова</h3>
-        <p class="service-card__desc">Глубокая защита лакокрасочного покрытия от агрессивной среды с гарантией до 12 месяцев.</p>
+        <p class="service-card__desc">Нанокерамика защищает лак от реагентов и УФ до 12 месяцев. Грязь смывается водой, кузов дольше остаётся чистым.</p>
         <div class="service-card__bottom">
           <span class="service-card__price">от 15 000 ₽</span>
           <a href="#" class="btn btn--outline service-card__btn" data-service="keramika">Подробнее</a>
@@ -118,9 +119,9 @@
     <div class="container about__inner">
       <div class="about__content">
         <div class="about__eyebrow">О СТУДИИ ZERVOLTIX</div>
-        <h2 class="about__title">Возвращаем автомобилю вид нового — с полной гарантией качества</h2>
-        <p class="about__desc">ZERVOLTIX студия детейлинга полного цикла. Мы не работаем на поток и берём в бокс не больше трёх автомобилей одновременно, чтобы уделить внимание каждой детали кузова и салона.</p>
-        <p class="about__desc">Все работы проводим в чистой зоне с профессиональным выставочным светом для контроля качества. Используем только сертифицированную автохимию Koch Chemie и полиуретановые плёнки SunTek.</p>
+        <h2 class="about__title">Качество – прежде всего</h2>
+        <p class="about__desc">ZERVOLTIX – закрытая студия детейлинга, где не гонятся за потоком машин. Мы берём в работу не больше трёх автомобилей одновременно, чтобы мастер не спешил и уделял внимание каждому стыку, канту и элементу салона.</p>
+        <p class="about__desc">Мы не навязываем лишних процедур: сначала осматриваем кузов под выставочным светом, замеряем толщину лака и честно говорим, какие работы действительно нужны, а на чём можно сэкономить без потери результата. Используем профессиональную автохимию, сертифицированные защитные плёнки и деликатное полировальное оборудование.</p>
         <hr class="about__divider">
         <div class="about__stats">
           <div class="about__stat">
@@ -133,7 +134,7 @@
           </div>
           <div class="about__stat">
             <span class="about__stat-number">100%</span>
-            <span class="about__stat-label">фотоотчёт этапов в Telegram</span>
+            <span class="about__stat-label">фотоотчёт этапов в мессенджере</span>
           </div>
         </div>
       </div>
@@ -143,28 +144,28 @@
      <div class="container documents__inner">
        <div class="documents__header">
          <h2 class="documents__title">Документы и ответственность</h2>
-         <p class="documents__subtitle">Наша работа не заканчивается в день выдачи автомобиля: фиксируем все условия в договоре, ведём историю обслуживания и остаёмся на связи по вопросам ухода за покрытием.</p>
+         <p class="documents__subtitle">Условия фиксируем в договоре, историю обслуживания ведём после выдачи. По уходу за покрытием остаёмся на связи.</p>
        </div>
        <div class="documents__grid">
          <article class="doc-card">
            <div class="doc-card__stripe"></div>
-           <h3 class="doc-card__title">Официальная гарантия до 5 лет</h3>
-           <p class="doc-card__text">На оклейку полиуретановой плёнкой SunTek и монтажные работы действует письменная гарантия студии 5 лет. Сроки и условия по керамическим составам фиксируем в заказ-наряде до старта работ.</p>
+           <h3 class="doc-card__title">Полная материальная ответственность</h3>
+           <p class="doc-card__text">Перед стартом оформляем договор и акт приёмки. Студия отвечает за сохранность автомобиля в боксе.</p>
          </article>
          <article class="doc-card">
            <div class="doc-card__stripe"></div>
-           <h3 class="doc-card__title">Приёмка под выставочным светом</h3>
-           <p class="doc-card__text">Выдаём автомобиль в специально освещённой зоне: вы спокойно осматриваете кузов и салон, проверяете качество работы под разными углами и принимаете результат без спешки.</p>
+           <h3 class="doc-card__title">Охраняемый бокс 24/7</h3>
+           <p class="doc-card__text">Машина стоит в закрытом тёплом боксе под охраной и камерами 24/7. В рабочую зону входят только мастера.</p>
          </article>
          <article class="doc-card">
            <div class="doc-card__stripe"></div>
-           <h3 class="doc-card__title">Фото- и видеоотчёт в Telegram</h3>
-           <p class="doc-card__text">Фиксируем состояние автомобиля при приёмке и отправляем ключевые этапы подготовки, полировки и нанесения защитных составов — вы видите весь процесс, даже не находясь в боксе.</p>
+           <h3 class="doc-card__title">Фиксация состояния при приёмке</h3>
+           <p class="doc-card__text">При приёмке осматриваем кузов и салон под выставочным светом. Все сколы и царапины заносим в акт – при выдаче разногласий нет.</p>
          </article>
          <article class="doc-card">
            <div class="doc-card__stripe"></div>
-           <h3 class="doc-card__title">Сервисная история автомобиля</h3>
-           <p class="doc-card__text">Записываем дату визита, использованные составы и рекомендации по мойке. На плановом осмотре или коррекции мастер сразу видит, какие материалы нанесены на кузов.</p>
+           <h3 class="doc-card__title">Защита салона и бережная разборка</h3>
+           <p class="doc-card__text">Накрываем руль, сиденья и пороги чехлами. Детали снимаем специнструментом и ставим на оригинальный крепёж – ЛКП не страдает.</p>
          </article>
        </div>
      </div>
@@ -177,9 +178,10 @@
           <select name="service" class="form__select" required>
             <option value="">Выбрать услугу</option>
             <option value="polirovka-kuzova">Полировка кузова от 12 000 ₽</option>
-            <option value="keramika-9h">Керамическое покрытие 9H от 18 000 ₽</option>
+            <option value="keramika-9h">Нанокерамика кузова от 15 000 ₽</option>
             <option value="himchistka-salona">Химчистка салона от 9 500 ₽</option>
             <option value="antigravijnaya-plynka">Оклейка антигравийной плёнкой от 25 000 ₽</option>
+            <option value="polirovka-far">Полировка фар от 3 500 ₽</option>
           </select>
           <input type="text" name="name" class="form__input" placeholder="Имя" required>
         </div>
@@ -202,8 +204,8 @@
     <div class="container footer__inner">
       <div class="footer__contacts">
         <div class="footer__address">г. Москва, ул. Пятницкая, 15</div>
-        <div class="footer__schedule">Ежедневно с 09:00 до 21:00, без выходных</div>
-        <a class="footer__tel" href="tel:+74950000000">+7 (495) 000-00-00</a>
+        <a class="footer__tel" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        <a href="#" class="footer__tel footer__tel--contacts" id="open-contacts-footer">Контакты</a>
       </div>
       <div class="footer__legal">
         <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
@@ -212,6 +214,85 @@
     </div>
   </footer>
 
+  <!-- Модальное окно: Рассчитать стоимость -->
+  <div class="modal" id="modal-calc" aria-hidden="true">
+    <div class="modal__backdrop"></div>
+    <div class="modal__window modal__window--calc" role="dialog" aria-modal="true" aria-labelledby="modal-calc-title">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <div class="modal__content">
+        <h2 class="modal__title" id="modal-calc-title">Рассчитать стоимость</h2>
+        <p class="modal__desc">Выберите класс, состояние и опции – цена пересчитается сразу.</p>
+
+        <div class="calc-step">
+          <div class="calc-step__head">
+            <span class="calc-step__num">1</span>
+            <span class="calc-step__title">Класс автомобиля</span>
+          </div>
+          <div class="calc-tabs" role="group" aria-label="Класс автомобиля">
+            <button type="button" class="calc-tab is-active" data-class="1" aria-pressed="true">Седан / Хэтчбек</button>
+            <button type="button" class="calc-tab" data-class="1.2" aria-pressed="false">Кроссовер / Универсал</button>
+            <button type="button" class="calc-tab" data-class="1.35" aria-pressed="false">Внедорожник / Минивэн</button>
+          </div>
+        </div>
+
+        <div class="calc-step">
+          <div class="calc-step__head">
+            <span class="calc-step__num">2</span>
+            <span class="calc-step__title">Степень износа / сложность работ</span>
+          </div>
+          <div class="calc-levels">
+            <button type="button" class="calc-level is-active" data-level="1" aria-pressed="true">
+              <span class="calc-level__title">Лёгкое обновление</span>
+              <span class="calc-level__desc">Коррекция блеска и освежение салона. Базовый уровень.</span>
+            </button>
+            <button type="button" class="calc-level" data-level="1.35" aria-pressed="false">
+              <span class="calc-level__title">Средний износ</span>
+              <span class="calc-level__desc">Убираем паутинку, делаем глубокую чистку, защита на 1–2 года. +35% к базе.</span>
+            </button>
+            <button type="button" class="calc-level" data-level="1.75" aria-pressed="false">
+              <span class="calc-level__title">Максимальная защита</span>
+              <span class="calc-level__desc">Восстановительная полировка, бронеплёнка зон риска и керамика. +75% к базе.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="calc-step">
+          <div class="calc-step__head">
+            <span class="calc-step__num">3</span>
+            <span class="calc-step__title">Дополнительные опции</span>
+          </div>
+          <div class="calc-options">
+            <label class="calc-option">
+              <input type="checkbox" data-option="Антидождь на все стёкла" data-price="3500">
+              <span class="calc-option__box"></span>
+              <span class="calc-option__label">Антидождь на все стёкла</span>
+              <span class="calc-option__price">+3 500 ₽</span>
+            </label>
+            <label class="calc-option">
+              <input type="checkbox" data-option="Полировка и бронь фар" data-price="5000">
+              <span class="calc-option__box"></span>
+              <span class="calc-option__label">Полировка и бронь фар</span>
+              <span class="calc-option__price">+5 000 ₽</span>
+            </label>
+            <label class="calc-option">
+              <input type="checkbox" data-option="Озонация и защита кожи салона" data-price="4500">
+              <span class="calc-option__box"></span>
+              <span class="calc-option__label">Озонация и защита кожи салона</span>
+              <span class="calc-option__price">+4 500 ₽</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="calc-total">
+          <span class="calc-total__label">Ориентировочная стоимость</span>
+          <span class="calc-total__value" id="calcTotal">от 15 000 ₽</span>
+          <span class="calc-total__note">Точную цену мастер подтвердит после осмотра.</span>
+          <button type="button" class="btn btn--primary modal__btn calc-total__btn" id="calcSubmit">Записаться с этим расчётом</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Модальное окно: Полировка кузова -->
   <div class="modal" id="modal-polirovka" aria-hidden="true">
     <div class="modal__backdrop"></div>
@@ -219,17 +300,17 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <h2 class="modal__title" id="modal-polirovka-title">Полировка кузова</h2>
-        <p class="modal__desc">Восстанавливаем блеск и глубину цвета лакокрасочного покрытия. Удаляем до 95 % микроцарапин и потертостей, возвращая автомобилю салонный вид и защитные свойства.</p>
+        <p class="modal__desc">Убираем до 95% микроцарапин и паутинки, возвращаем глубину цвета. Полируем машинками Rupes с контролем толщины лака.</p>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
-          <li class="modal__list-item">Тщательная мойка и обезжиривание кузова перед началом работ.</li>
-          <li class="modal__list-item">Абразивная полировка с удалением царапин, потертостей и окисления лакокрасочного слоя.</li>
-          <li class="modal__list-item">Финальная защитная полировка нанокомпозиционным составом для блеска на 2–3 месяца.</li>
-          <li class="modal__list-item">Осмотр результата под жёстким светом и выдача автомобиля с гарантией.</li>
+          <li class="modal__list-item">Двухфазная мойка и обезжиривание кузова.</li>
+          <li class="modal__list-item">Абразивная полировка: убираем царапины, потёртости и окисление лака.</li>
+          <li class="modal__list-item">Финишная защита составом на 2–3 месяца.</li>
+          <li class="modal__list-item">Осмотр под жёстким светом и выдача с гарантией.</li>
         </ul>
         <div class="modal__info-row">
           <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">6–8 часов (в зависимости от состояния покрытия)</span></div>
-          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Глубокий блеск и защита на весь срок службы покрытия</span></div>
+          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Блеск и защита на 2–3 месяца</span></div>
         </div>
         <h3 class="modal__subtitle">Цены</h3>
         <ul class="modal__prices">
@@ -246,10 +327,10 @@
         </label>
         <div class="modal__form" id="form-polirovka" style="display:none;">
           <input type="hidden" name="service" value="Полировка кузова">
-          <input type="text" name="name" placeholder="Ваше имя" class="modal__input" required>
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
-          <div class="modal__success" id="success-polirovka" style="display:none;"><p>Заявка принята! Мы перезвоним в течение 15 минут, чтобы подтвердить запись и время.</p></div>
+          <div class="modal__success" id="success-polirovka" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
@@ -262,13 +343,13 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <h2 class="modal__title" id="modal-keramika-title">Керамическое покрытие 9H</h2>
-        <p class="modal__desc">Нанесение керамического состава с твёрдостью 9H, который создаёт гидрофобный слой, защищает от ультрафиолета, химии и мелких царапин, придавая кузову глубокий блеск.</p>
+        <p class="modal__desc">Керамика 9H создаёт гидрофобный слой: защищает лак от УФ, химии и мелких царапин, добавляет глубину цвета.</p>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
-          <li class="modal__list-item">Мойка и обезжиривание кузова с удалением смол и дорожного налёта.</li>
-          <li class="modal__list-item">Лёгкая абразивная подготовка для идеального сцепления керамики с лаком.</li>
-          <li class="modal__list-item">Нанесение 2 слоёв керамики 9H + 1 слой финишного покрытия (Top Coat).</li>
-          <li class="modal__list-item">Сушка в камере и контрольный осмотр с выдачей гарантийного талона.</li>
+          <li class="modal__list-item">Двухфазная мойка, удаление смол и дорожного налёта, обезжиривание.</li>
+          <li class="modal__list-item">Лёгкая абразивная подготовка, чтобы керамика держалась на лаке.</li>
+          <li class="modal__list-item">Наносим 2 слоя керамики 9H и финишный слой Top Coat.</li>
+          <li class="modal__list-item">Сушка в камере, контрольный осмотр и гарантийный талон.</li>
         </ul>
         <div class="modal__info-row">
           <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">8–10 часов (в зависимости от размера авто)</span></div>
@@ -289,10 +370,10 @@
         </label>
         <div class="modal__form" id="form-keramika" style="display:none;">
           <input type="hidden" name="service" value="Керамическое покрытие 9H">
-          <input type="text" name="name" placeholder="Ваше имя" class="modal__input" required>
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
-          <div class="modal__success" id="success-keramika" style="display:none;"><p>Заявка принята! Мы перезвоним в течение 15 минут, чтобы подтвердить запись на керамику 9H.</p></div>
+          <div class="modal__success" id="success-keramika" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
@@ -305,17 +386,17 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <h2 class="modal__title" id="modal-himchistka-title">Химчистка салона автомобиля</h2>
-        <p class="modal__desc">Глубокая чистка сидений, ковриков, потолка и багажника. Удаляем пятна, пыль и посторонние запахи, возвращая салону чистоту и свежесть.</p>
+        <p class="modal__desc">Деликатная химчистка паром и составами Koch Chemie: сиденья, коврики, потолок, багажник. Убираем пятна и запахи.</p>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
-          <li class="modal__list-item">Химчистка сидений и обивки с выведением сложных загрязнений.</li>
-          <li class="modal__list-item">Чистка ковриков, потолка и пластиковых элементов салона паром и химией.</li>
-          <li class="modal__list-item">Устранение запахов и дезинфекция кондиционером и озоном.</li>
-          <li class="modal__list-item">Защитная пропитка тканей и кожи с эффектом длительной чистоты.</li>
+          <li class="modal__list-item">Чистим сиденья и обивку, выводим сложные пятна.</li>
+          <li class="modal__list-item">Коврики, потолок и пластик обрабатываем паром и химией.</li>
+          <li class="modal__list-item">Убираем запахи, дезинфицируем кондиционер и салон озоном.</li>
+          <li class="modal__list-item">Наносим защитную пропитку на ткань и кожу.</li>
         </ul>
         <div class="modal__info-row">
           <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">6–8 часов (в зависимости от степени загрязнения)</span></div>
-          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Чистый и свежий салон без посторонних запахов</span></div>
+          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Салон без пятен и посторонних запахов</span></div>
         </div>
         <h3 class="modal__subtitle">Цены</h3>
         <ul class="modal__prices">
@@ -332,10 +413,10 @@
         </label>
         <div class="modal__form" id="form-himchistka" style="display:none;">
           <input type="hidden" name="service" value="Химчистка салона автомобиля">
-          <input type="text" name="name" placeholder="Ваше имя" class="modal__input" required>
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
-          <div class="modal__success" id="success-himchistka" style="display:none;"><p>Заявка принята! Мы перезвоним в течение 15 минут, чтобы подтвердить запись на химчистку салона.</p></div>
+          <div class="modal__success" id="success-himchistka" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
@@ -348,13 +429,13 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <h2 class="modal__title" id="modal-plyonka-title">Оклейка антигравийной плёнкой</h2>
-        <p class="modal__desc">Оклейка капота, бампера, фар и зеркал полиуретановой плёнкой толщиной 190–210 мкм. Защита от сколов, царапин и дорожного мусора без изменения внешнего вида автомобиля.</p>
+        <p class="modal__desc">Оклеиваем капот, бампер, фары и зеркала полиуретаном SunTek или Llumar 190–210 мкм. Защита от сколов и царапин, внешний вид не меняется.</p>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
           <li class="modal__list-item">Мойка, обезжиривание и обработка поверхностей перед оклейкой.</li>
           <li class="modal__list-item">Выкраивание и нанесение плёнки на капот, бампер, фары, зеркала и пороги (при необходимости).</li>
-          <li class="modal__list-item">Сушка и просушка плёнки с удалением пузырей и зазоров.</li>
-          <li class="modal__list-item">Гарантия на плёнку и монтаж до 7 лет.</li>
+          <li class="modal__list-item">Просушиваем плёнку, убираем пузыри и зазоры.</li>
+          <li class="modal__list-item">Гарантия на плёнку и монтаж – до 5 лет.</li>
         </ul>
         <div class="modal__info-row">
           <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">5–8 часов (в зависимости от зон)</span></div>
@@ -375,10 +456,10 @@
         </label>
         <div class="modal__form" id="form-plyonka" style="display:none;">
           <input type="hidden" name="service" value="Оклейка антигравийной плёнкой">
-          <input type="text" name="name" placeholder="Ваше имя" class="modal__input" required>
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
-          <div class="modal__success" id="success-plyonka" style="display:none;"><p>Заявка принята! Мы перезвоним в течение 15 минут, чтобы подтвердить запись на оклейку антигравийной плёнкой.</p></div>
+          <div class="modal__success" id="success-plyonka" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
@@ -391,16 +472,16 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <h2 class="modal__title" id="modal-phare-title">Полировка фар</h2>
-        <p class="modal__desc">Восстановление прозрачности и яркости фар. Удаляем помутнения, микроцарапины и поверхностные повреждения для безопасного вождения в тёмное время суток.</p>
+        <p class="modal__desc">Шлифуем и полируем фары, убираем помутнение и окисленный лак. Свет ярче, результат закрепляем защитным покрытием.</p>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
           <li class="modal__list-item">Шлифовка фар с удалением окисленного слоя лака.</li>
-          <li class="modal__list-item">Полировка и защита линзы с восстановлением прозрачности.</li>
-          <li class="modal__list-item">Нанесение защитного лака для долговечности результата.</li>
+          <li class="modal__list-item">Полируем линзу до прозрачности.</li>
+          <li class="modal__list-item">Наносим защитный лак, чтобы результат держался дольше.</li>
         </ul>
         <div class="modal__info-row">
           <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">2–4 часа (от 2 фар)</span></div>
-          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Прозрачность и защита фар на весь срок эксплуатации</span></div>
+          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">Прозрачность фар и защитное покрытие</span></div>
         </div>
         <h3 class="modal__subtitle">Цены (от 2 фар)</h3>
         <ul class="modal__prices">
@@ -417,14 +498,108 @@
         </label>
         <div class="modal__form" id="form-phare" style="display:none;">
           <input type="hidden" name="service" value="Полировка фар">
-          <input type="text" name="name" placeholder="Ваше имя" class="modal__input" required>
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
-          <div class="modal__success" id="success-phare" style="display:none;"><p>Заявка принята! Мы перезвоним в течение 15 минут, чтобы подтвердить запись на полировку фар.</p></div>
+          <div class="modal__success" id="success-phare" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
   </div>
+
+<!-- Модальное окно: Контакты и прямая связь с мастерами -->
+  <div class="contacts-modal modal" id="modal-contacts" aria-hidden="true">
+    <div class="contacts-modal__backdrop"></div>
+    <div class="contacts-modal__window" role="dialog" aria-modal="true" aria-labelledby="modal-contacts-title">
+      <button class="contacts-modal__close" aria-label="Закрыть">×</button>
+      <div class="contacts-modal__content">
+        <header class="contacts-modal__head">
+          <div class="contacts-modal__eyebrow">— ПРЯМАЯ СВЯЗЬ С МАСТЕРАМИ</div>
+          <h2 class="contacts-modal__title" id="modal-contacts-title">Контакты профильных мастеров</h2>
+          <p class="contacts-modal__desc">Напишите напрямую в нужный цех по вашей задаче — оценим объём работ по фото за 10 минут.</p>
+        </header>
+
+        <div class="contacts-modal__grid">
+          <article class="contacts-card">
+            <div class="contacts-card__stripe"></div>
+            <span class="contacts-card__badge">Цех оклейки и защиты</span>
+            <div class="contacts-card__body">
+              <h3 class="contacts-card__name">Старший мастер-арматурщик</h3>
+              <p class="contacts-card__spec">Антигравийная плёнка и бронирование</p>
+              <p class="contacts-card__desc">Консультация по защите зон риска, подбору полиуретана и раскрою лекал без стыков.</p>
+            </div>
+            <div class="contacts-card__footer">
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Телефон</span>
+                <span class="contacts-card__phone">+7 (000) 000-00-00</span>
+              </div>
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Мессенджер</span>
+                <span class="contacts-card__messenger">@zervoltix_wrap</span>
+              </div>
+              <div class="contacts-card__actions">
+                <button type="button" class="contacts-card__btn" data-copy="@zervoltix_wrap">Написать в Telegram</button>
+                <button type="button" class="contacts-card__btn" data-copy="+7 (000) 000-00-00">Позвонить</button>
+              </div>
+            </div>
+          </article>
+          <article class="contacts-card">
+            <div class="contacts-card__stripe"></div>
+            <span class="contacts-card__badge">Цех полировки и керамики</span>
+            <div class="contacts-card__body">
+              <h3 class="contacts-card__name">Ведущий технолог ЛКП</h3>
+              <p class="contacts-card__spec">Коррекция блеска и защитные составы</p>
+              <p class="contacts-card__desc">Оценка состояния лака по фото или видео, подбор многоступенчатой полировки и керамики.</p>
+            </div>
+            <div class="contacts-card__footer">
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Телефон</span>
+                <span class="contacts-card__phone">+7 (000) 000-00-00</span>
+              </div>
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Мессенджер</span>
+                <span class="contacts-card__messenger">@zervoltix_detail</span>
+              </div>
+              <div class="contacts-card__actions">
+                <button type="button" class="contacts-card__btn" data-copy="@zervoltix_detail">Написать в Telegram</button>
+                <button type="button" class="contacts-card__btn" data-copy="+7 (000) 000-00-00">Позвонить</button>
+              </div>
+            </div>
+          </article>
+          <article class="contacts-card">
+            <div class="contacts-card__stripe"></div>
+            <span class="contacts-card__badge">Цех детейлинга салона</span>
+            <div class="contacts-card__body">
+              <h3 class="contacts-card__name">Мастер по реставрации интерьера</h3>
+              <p class="contacts-card__spec">Деликатная химчистка и уход за кожей</p>
+              <p class="contacts-card__desc">Подбор безопасной чистки кожи и алькантары, устранение запахов и защитная пропитка.</p>
+            </div>
+            <div class="contacts-card__footer">
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Телефон</span>
+                <span class="contacts-card__phone">+7 (000) 000-00-00</span>
+              </div>
+              <div class="contacts-card__contact">
+                <span class="contacts-card__label">Мессенджер</span>
+                <span class="contacts-card__messenger">@zervoltix_salon</span>
+              </div>
+              <div class="contacts-card__actions">
+                <button type="button" class="contacts-card__btn" data-copy="@zervoltix_salon">Написать в Telegram</button>
+                <button type="button" class="contacts-card__btn" data-copy="+7 (000) 000-00-00">Позвонить</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <footer class="contacts-modal__footer">
+          <p class="contacts-modal__footer-text">г. Москва, ул. Пятницкая, 15 · Ежедневно 09:00–21:00</p>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Тост-уведомление о копировании контакта -->
+  <div class="contacts-toast" id="contacts-toast" role="status" aria-live="polite"></div>
 
   <script src="script.js" defer></script>
 </body>
