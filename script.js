@@ -221,13 +221,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const serviceMap = {
     polirovka: 'polirovka',
     keramika: 'keramika',
+    nanokeramika: 'keramika',
     himchistka: 'himchistka',
     plyonka: 'plyonka',
     phare: 'phare'
   };
 
   function openModal(serviceKey) {
-    const modalId = `modal-${serviceKey}`;
+    const modalKey = serviceMap[serviceKey] || serviceKey;
+    const modalId = `modal-${modalKey}`;
     const modal = document.getElementById(modalId);
     if (modal) {
       modal.classList.add('open');
