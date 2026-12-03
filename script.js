@@ -221,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const serviceMap = {
     polirovka: 'polirovka',
     keramika: 'keramika',
-    nanokeramika: 'keramika',
+    nanokeramika: 'nanokeramika',
     himchistka: 'himchistka',
     plyonka: 'plyonka',
     phare: 'phare'

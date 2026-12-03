@@ -343,7 +343,7 @@
       <button class="modal__close" aria-label="Закрыть">×</button>
       <div class="modal__content">
         <p class="modal__desc">Керамика 9H создаёт гидрофобный слой: защищает лак от УФ, химии и мелких царапин, добавляет глубину цвета.</p>
-        <h2 class="modal__title" id="modal-keramika-title">Нанокерамика кузова</h2>
+        <h2 class="modal__title" id="modal-keramika-title">Керамическое покрытие 9H</h2>
         <h3 class="modal__subtitle">Что входит в услугу:</h3>
         <ul class="modal__list">
           <li class="modal__list-item">Двухфазная мойка, удаление смол и дорожного налёта, обезжиривание.</li>
@@ -374,6 +374,49 @@
           <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
           <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
           <div class="modal__success" id="success-keramika" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно: Нанокерамика кузова -->
+  <div class="modal" id="modal-nanokeramika" aria-hidden="true">
+    <div class="modal__backdrop"></div>
+    <div class="modal__window" role="dialog" aria-modal="true" aria-labelledby="modal-nanokeramika-title">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <div class="modal__content">
+        <p class="modal__desc">Нанокерамика создаёт гидрофобный слой: защищает лак от УФ, химии и мелких царапин, добавляет глубину цвета.</p>
+        <h2 class="modal__title" id="modal-nanokeramika-title">Нанокерамика кузова</h2>
+        <h3 class="modal__subtitle">Что входит в услугу:</h3>
+        <ul class="modal__list">
+          <li class="modal__list-item">Двухфазная мойка, удаление смол и дорожного налёта, обезжиривание.</li>
+          <li class="modal__list-item">Лёгкая абразивная подготовка, чтобы керамика держалась на лаке.</li>
+          <li class="modal__list-item">Наносим 2 слоя керамики 9H и финишный слой Top Coat.</li>
+          <li class="modal__list-item">Сушка в камере, контрольный осмотр и гарантийный талон.</li>
+        </ul>
+        <div class="modal__info-row">
+          <div class="modal__info-card"><span class="modal__info-label">Время работы</span><span class="modal__info-value">8–10 часов (в зависимости от размера авто)</span></div>
+          <div class="modal__info-card"><span class="modal__info-label">Гарантия</span><span class="modal__info-value">До 2 лет или 30 000 км при правильном уходе</span></div>
+        </div>
+        <h3 class="modal__subtitle">Цены</h3>
+        <ul class="modal__prices">
+          <li class="modal__price-row"><span>Седан / универсал</span><span>15 000 ₽</span></li>
+          <li class="modal__price-row"><span>Универсал / внедорожник</span><span>20 000 ₽</span></li>
+          <li class="modal__price-row"><span>Внедорожник / минивэн</span><span>24 000 ₽</span></li>
+        </ul>
+        <button class="modal__btn btn--primary" id="open-form-nanokeramika">Записаться со скидкой</button>
+        <label class="modal__checkbox">
+          <input type="checkbox" name="agree" required>
+          <span class="modal__checkbox__box"></span>
+          <span>Я согласен с обработкой персональных данных</span>
+          <a href="privacy.html" class="modal__checkbox__link">Политика конфиденциальности</a>
+        </label>
+        <div class="modal__form" id="form-nanokeramika" style="display:none;">
+          <input type="hidden" name="service" value="Нанокерамика кузова">
+          <input type="text" name="name" placeholder="Имя" class="modal__input" required>
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" class="modal__input" inputmode="tel" required>
+          <button class="modal__btn modal__btn--submit" type="button">Записаться</button>
+          <div class="modal__success" id="success-nanokeramika" style="display:none;"><p>Отличная работа интерфейса. Введённые данные не сохраняются и не передаются третьим лицам.</p></div>
         </div>
       </div>
     </div>
